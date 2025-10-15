@@ -5,11 +5,9 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Joki Elektro - MessyDollate</title>
 
-  <!-- Bootstrap 4 (opsional untuk utilitas) -->
+  <!-- Bootstrap 4 -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet">
-
-  <!-- Custom CSS -->
-  <link rel="stylesheet" href="assets\css\style.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
 
@@ -26,16 +24,17 @@
     </div>
   </header>
 
-  <!-- SECTION 1: HOME -->
+  <!-- HOME -->
   <section id="home" class="page page-1">
     <div class="container content">
-      <h1 class="title">Selamat datang di Joki Elektro</h1>
+      <h1 class="title">Selamat Datang di Joki Elektro</h1>
       <p class="subtitle">by <span class="muted">@messydollate</span></p>
-      <a class="btn btn-primary btn-lg mt-4" href="#services">Lihat Pilihan</a>
+      <p class="desc">Solusi cepat dan terpercaya untuk tugas-tugas elektro ⚡</p>
+      <a class="btn btn-primary mt-3" href="#services">Lihat Pilihan</a>
     </div>
   </section>
 
-  <!-- SECTION 2: SERVICES / PILIHAN JOKI -->
+  <!-- SERVICES -->
   <section id="services" class="page page-2">
     <div class="container content">
       <h2>Pilihan Joki</h2>
@@ -51,50 +50,32 @@
     </div>
   </section>
 
-  <!-- SECTION 3: CONTACT -->
+  <!-- CONTACT -->
   <section id="contact" class="page page-3">
     <div class="container content">
       <h2>Kontak Person</h2>
       <p><strong>Nomor HP:</strong> 0895363270444</p>
-      <p><strong>Twitter:</strong> <a href="https://twitter.com/messydollate" target="_blank" rel="noopener noreferrer">@messydollate</a></p>
-      <a class="btn btn-light mt-3" href="#feedback">Kirim Kritik & Saran</a>
+      <p><strong>Twitter:</strong> <a href="https://twitter.com/messydollate" target="_blank">@messydollate</a></p>
     </div>
   </section>
 
-  <!-- SECTION 4: FEEDBACK (Kritik & Saran) -->
+  <!-- FEEDBACK -->
   <section id="feedback" class="page page-4">
     <div class="container content">
       <h2>Kritik & Saran</h2>
-
-      <form id="feedbackForm" class="feedback-form" onsubmit="return false;">
-        <div class="form-group">
-          <label for="name">Nama</label>
-          <input id="name" class="form-control" type="text" placeholder="Nama Anda" />
-        </div>
-
-        <div class="form-group">
-          <label for="email">Email (opsional)</label>
-          <input id="email" class="form-control" type="email" placeholder="email@contoh.com" />
-        </div>
-
-        <div class="form-group">
-          <label for="message">Kritik / Saran</label>
-          <textarea id="message" class="form-control" rows="5" placeholder="Tulis kritik atau saran..."></textarea>
-        </div>
-
-        <button class="btn btn-dark" type="submit" onclick="alert('Terima kasih! (Form belum terhubung, ini hanya template)')">Kirim</button>
-      </form>
+      <p class="lead">Untuk kritik dan saran, silakan hubungi kami melalui kontak person di atas 💌</p>
+      <a class="btn btn-dark mt-3" href="#contact">Hubungi Sekarang</a>
     </div>
   </section>
 
   <!-- FOOTER -->
-  <footer class="site-footer">
-    <div class="container text-center">
-      <small>© 2025. Joki Elektro by @messydollate. All Rights Reserved.</small>
+  <footer class="site-footer text-center">
+    <div class="container">
+      <small>© 2025 Joki Elektro by @messydollate. All Rights Reserved.</small>
     </div>
   </footer>
 
-  <!-- Optional JS (Bootstrap dependencies) -->
+  <!-- Bootstrap JS -->
   <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
